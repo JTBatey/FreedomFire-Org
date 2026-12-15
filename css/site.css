@@ -555,6 +555,10 @@ h3 {
   inset:0;
   width:100%;
   height:100%}
+.bruce-staff-photo {overflow:hidden}
+.bruce-staff-photo img {
+  transform:scale(2.3);
+  transform-origin:8% 15%}
 .block-video {
   aspect-ratio:auto}
 .video-embed {
