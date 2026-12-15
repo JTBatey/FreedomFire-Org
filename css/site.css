@@ -832,6 +832,18 @@ body[data-page="partnerships"] .partner-section .partner-section-title {
   text-decoration:none}
 .downtown-church-social a:focus-visible {outline:2px solid var(--rust);outline-offset:3px}
 .downtown-church-social svg {display:block;width:34px;height:34px}
+.church-easter-media {
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:16px}
+.church-easter-media h2 {margin:0;text-align:center}
+.church-easter-media video {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:960/404;
+  background:#111}
 .downtown-checks-box {
   display:flex;
   flex-direction:column;
