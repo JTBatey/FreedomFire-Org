@@ -205,6 +205,16 @@ p:last-child {
   display:block;
   width:100%;
   height:auto}
+.history-content {
+  max-width:900px;
+  margin:0 auto;
+  padding:36px 6vw 60px}
+.history-content h1 {
+  text-align:center;
+  margin-bottom:2rem}
+.history-content p {
+  line-height:1.65;
+  margin-bottom:1.4rem}
 .layout-grid {
   --gap:11px;
   --container:min(1500px,92vw);
